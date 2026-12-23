@@ -1,0 +1,417 @@
+{
+ "_about": "Task kinds. 'patterns' are case-insensitive regexes; the kind with the most hits wins, with a bonus for a hit in the first four words (the main verb). first_action: one physical action, starts with a verb, doable in under 2 minutes, 20 words max after filling {person}/{topic}/{short}. first_action_by_demon overrides it for one demon. script lines are fill-in-the-blank shapes (___ or [...]), never finished text for something they'll hand in. chunks are the natural steps; the planner keeps 3-6 of them, merging neighbours when time is short. front_load (minutes per chunk) marks short tasks whose first chunks happen right now, back to back. crunch is the 3-step version used when there's under an hour left or the deadline passed.",
+ "order": [
+  "phone_call",
+  "text_message",
+  "email",
+  "applying",
+  "writing",
+  "homework",
+  "studying",
+  "coding",
+  "admin",
+  "cleaning"
+ ],
+ "kinds": {
+  "phone_call": {
+   "patterns": [
+    "\\bcall\\w*",
+    "\\bphone\\b",
+    "\\bring (?:up|back)\\b",
+    "voicemail",
+    "\\bdial\\b",
+    "\\bcall back\\b"
+   ],
+   "first_action": "Put {person}'s number on your screen and jot three bullets: who you are, the problem, what you want.",
+   "script_label": "Call opener (fill in the blanks)",
+   "script": [
+    "Hi, this is ___ from ___. I'm calling about {topic}.",
+    "It started ___, and right now ___.",
+    "Could someone ___ by ___?",
+    "If it goes to voicemail: the same three lines, then your number, then \"please call me back by ___.\""
+   ],
+   "chunks": [
+    "Write your three bullets",
+    "Make the call (voicemail counts) and note what they said, with the date",
+    "Send a short follow-up text or email repeating what was agreed"
+   ],
+   "stall": [
+    "Dial before you feel ready; the opener is on the screen, read it."
+   ],
+   "front_load": [
+    10,
+    10,
+    10
+   ]
+  },
+  "email": {
+   "patterns": [
+    "\\be-?mail\\w*",
+    "\\breply\\b",
+    "\\brespond\\b",
+    "\\bwrite back\\b",
+    "\\binbox\\b"
+   ],
+   "first_action": "Open a new email to {person} and type only the subject line.",
+   "script_label": "Email opener (fill in the blanks)",
+   "script": [
+    "Subject: ___ (by ___)",
+    "Hi {person_short}, I'm writing about {topic}.",
+    "Could you ___ by ___?",
+    "Thanks, ___"
+   ],
+   "chunks": [
+    "Subject line and the one-sentence ask",
+    "Rough body, three sentences max",
+    "Read it once and hit send"
+   ],
+   "stall": [
+    "Send it at 80%: a clear, short email beats a perfect one that never leaves drafts."
+   ],
+   "front_load": [
+    10,
+    10,
+    5
+   ]
+  },
+  "applying": {
+   "patterns": [
+    "\\bappl(?:y|ying|ication)\\b",
+    "cover letter",
+    "\\bresume\\b",
+    "\\bcv\\b",
+    "internship",
+    "\\bjob\\b",
+    "scholarship",
+    "personal statement",
+    "portfolio"
+   ],
+   "first_action": "Open the application and paste every question it asks into a new doc.",
+   "script_label": "Answer shape (fill in the blanks)",
+   "script": [
+    "I'm applying for ___ because ___.",
+    "One thing I've done that shows it: ___, which ___."
+   ],
+   "chunks": [
+    "Copy every question into one doc",
+    "Bullet answers, no sentences yet",
+    "Rough answers in full sentences",
+    "Fix the weakest answer",
+    "Final check and submit"
+   ],
+   "stall": [
+    "Answer the easiest question first, even if it's the last one."
+   ],
+   "crunch": [
+    "Bullet answers to every question",
+    "Turn the bullets into sentences",
+    "One read-through and submit"
+   ]
+  },
+  "writing": {
+   "patterns": [
+    "\\bessay\\w*",
+    "\\bpaper\\b",
+    "\\bwrit(?:e|ing)\\b",
+    "\\bdraft\\b",
+    "\\breport\\b",
+    "\\barticle\\b",
+    "\\bblog\\b",
+    "\\bchapter\\b",
+    "\\bthesis\\b",
+    "\\bstatement\\b",
+    "\\bstory\\b",
+    "\\bpost\\b",
+    "\\bnewsletter\\b",
+    "\\bspeech\\b",
+    "\\bproposal\\b",
+    "\\bdeck\\b",
+    "\\bslides?\\b",
+    "\\bpresentation\\b"
+   ],
+   "first_action": "Open a blank doc and title it \"{short} - ugly draft\".",
+   "first_action_by_demon": {
+    "perfectionism": "Open a blank doc and type the worst possible first sentence, on purpose.",
+    "unclear": "Write the prompt's main question at the top of a blank page, in your own words."
+   },
+   "script_label": "First-sentence shape (fill in the blanks; the words are yours)",
+   "script": [
+    "The question asks ___. My answer: ___, because ___."
+   ],
+   "script_personal": [
+    "The moment I ___, I realized ___.",
+    "Since then, I ___, which is why ___."
+   ],
+   "chunks": [
+    "Bullet dump: every idea, no sentences",
+    "Ugly draft of the opening",
+    "Rough draft of the middle",
+    "Rough draft of the ending",
+    "Read it out loud and fix the worst parts",
+    "Final check and submit"
+   ],
+   "stall": [
+    "Switch to bullets. Sentences can come later; ideas can't wait."
+   ],
+   "crunch": [
+    "Bullets for every point you'll make",
+    "Rough sentences under each bullet",
+    "One read-through and submit"
+   ]
+  },
+  "studying": {
+   "patterns": [
+    "\\bstudy\\w*",
+    "\\bexams?\\b",
+    "\\btests?\\b",
+    "\\bquiz\\w*",
+    "\\bmidterms?\\b",
+    "\\bfinals?\\b",
+    "flash ?cards",
+    "\\breview (?:my )?notes\\b",
+    "\\bread (?:the )?chapter",
+    "\\brevis\\w* for\\b",
+    "\\bmemori[sz]e\\b"
+   ],
+   "first_action": "Open your notes to the first page and write one question you think will be on it.",
+   "script_label": "Self-quiz opener (fill in the blanks)",
+   "script": [
+    "Without looking: the three main ideas of ___ are ___, ___ and ___.",
+    "The one I'd get wrong on the test: ___."
+   ],
+   "chunks": [
+    "List every topic on one page",
+    "Self-quiz the first topic from memory",
+    "Check answers and mark the weak spots",
+    "Self-quiz the next topics",
+    "Redo the weak spots",
+    "One last full practice run"
+   ],
+   "stall": [
+    "Close the notes and say one thing you remember out loud. Recall beats rereading."
+   ],
+   "crunch": [
+    "List the topics you're shakiest on",
+    "Self-quiz the shakiest topic",
+    "Quick pass over the rest"
+   ]
+  },
+  "coding": {
+   "patterns": [
+    "\\bcod(?:e|ing)\\b",
+    "\\bbugs?\\b",
+    "\\bdebug\\w*",
+    "\\brepo\\b",
+    "\\bfunction\\b",
+    "\\bapp\\b",
+    "\\bscript\\b",
+    "\\bdeploy\\w*",
+    "\\brefactor\\w*",
+    "pull request",
+    "\\bpr\\b",
+    "leetcode",
+    "\\bprogram\\w*"
+   ],
+   "first_action": "Open the project in your editor and run it once, exactly as it is.",
+   "script_label": "First comment (fill in the blanks)",
+   "script": [
+    "# FIRST: make ___ do ___ when ___",
+    "# DONE WHEN: ___"
+   ],
+   "chunks": [
+    "Run it and write down what breaks",
+    "Smallest piece that works",
+    "Next piece",
+    "Test the edge cases",
+    "Clean up and submit or push"
+   ],
+   "stall": [
+    "Shrink the goal to one function, or one failing line, and fix only that."
+   ],
+   "crunch": [
+    "Run it and write down what breaks",
+    "Fix the one thing that matters most",
+    "Test once and submit"
+   ]
+  },
+  "admin": {
+   "patterns": [
+    "\\bforms?\\b",
+    "\\btax(?:es)?\\b",
+    "paperwork",
+    "fafsa",
+    "insurance",
+    "\\brenew\\w*",
+    "\\bregist\\w*",
+    "\\bbills?\\b",
+    "receipts?",
+    "expense report",
+    "\\bdmv\\b",
+    "\\bbudget\\b",
+    "\\bbank\\w*",
+    "\\blease\\b",
+    "enrol+(?:ment)?",
+    "\\bportal\\b",
+    "questionnaire"
+   ],
+   "first_action": "Open the form and fill in only your name and today's date.",
+   "script_label": "Note to self at the top (fill in the blanks)",
+   "script": [
+    "I need for this: ___, ___, ___.",
+    "Don't know an answer? Write \"?\" and keep going. Fix the ?s at the end."
+   ],
+   "chunks": [
+    "Gather what you'll need in one place",
+    "Easy questions first",
+    "Hard questions, with a ? on the unknowns",
+    "Find the answers to the ? ones",
+    "Review once and submit"
+   ],
+   "stall": [
+    "Skip to the next question you can answer in under a minute."
+   ],
+   "crunch": [
+    "Answer every question you know",
+    "Mark the rest with ? (no guessing)",
+    "Submit, or send a note about the ? ones"
+   ]
+  },
+  "cleaning": {
+   "patterns": [
+    "\\bclean\\w*",
+    "\\btidy\\w*",
+    "laundry",
+    "\\bdishes\\b",
+    "\\bmy room\\b",
+    "declutter\\w*",
+    "vacuum\\w*",
+    "\\borgani[sz]e (?:my )?(?:closet|desk|room)"
+   ],
+   "first_action": "Pick up five things off the floor and put each one where it lives.",
+   "script_label": "Say it out loud (fill in the blank)",
+   "script": [
+    "\"I'm only doing the ___ for ten minutes. That's the whole deal.\""
+   ],
+   "chunks": [
+    "Trash and dishes out",
+    "Clothes into one pile",
+    "Clear one surface",
+    "Floor",
+    "Put back the stragglers"
+   ],
+   "stall": [
+    "Pick the smallest visible area, like one shelf, and finish only that."
+   ],
+   "crunch": [
+    "Trash and dishes",
+    "Clothes into one pile",
+    "Clear the surface people will see"
+   ]
+  },
+  "generic": {
+   "patterns": [],
+   "first_action": "Write \"{short}\" at the top of a page and list the very first step under it.",
+   "script_label": "Step card (fill in the blanks)",
+   "script": [
+    "First step: ___.",
+    "Done when: ___."
+   ],
+   "chunks": [
+    "Write the steps down",
+    "Do the first step",
+    "Do the middle steps",
+    "Finish and close it out"
+   ],
+   "stall": [
+    "Make the next step smaller until it takes two minutes."
+   ],
+   "crunch": [
+    "List the steps",
+    "Do the most important one",
+    "Close it out"
+   ]
+  },
+  "text_message": {
+   "patterns": [
+    "\\btext(?:ing)?\\b(?! ?book)",
+    "\\bdm\\b",
+    "\\bslack\\b",
+    "whatsapp",
+    "imessage",
+    "\\bgroup ?chat\\b",
+    "\\bmessage\\b"
+   ],
+   "first_action": "Open your chat with {person} and type only the first line. Don't send it yet.",
+   "script_label": "Text opener (fill in the blanks)",
+   "script": [
+    "Hey {person_short}, quick thing about {topic}: ___.",
+    "Would ___ work for you? No rush, but I'd like to sort it by ___."
+   ],
+   "chunks": [
+    "Type the first line and the ask",
+    "Read it once and send",
+    "Reply when they answer, or nudge once if they don't"
+   ],
+   "front_load": [
+    10,
+    5,
+    10
+   ],
+   "stall": [
+    "Send the short version. Two clear lines beat a paragraph you never send."
+   ]
+  },
+  "homework": {
+   "patterns": [
+    "problem set",
+    "\\bpset\\b",
+    "\\bhomework\\b",
+    "\\bhw\\b",
+    "worksheet",
+    "practice problems",
+    "\\bmath\\b",
+    "\\bcalc\\w*",
+    "\\bphysics\\b",
+    "\\bstats?\\b"
+   ],
+   "first_action": "Open the problem set and copy problem 1 onto a blank page.",
+   "script_label": "Problem setup (fill in the blanks)",
+   "script": [
+    "Given: ___. Find: ___.",
+    "The idea that connects them: ___ (from lecture ___)."
+   ],
+   "chunks": [
+    "Read every problem and star the easy ones",
+    "Do the starred ones",
+    "First hard problem: write what's given and what's asked",
+    "Next hard problems",
+    "Check answers and units, then submit"
+   ],
+   "crunch": [
+    "Do every problem you can do fast",
+    "Set up the hard ones (given, find, idea)",
+    "Check and submit"
+   ],
+   "stall": [
+    "Do the easiest problem left, even if it's out of order."
+   ]
+  }
+ },
+ "school_words": "\\b(?:essay|paper|assignment|homework|class|course|professor|prof|teacher|lab report|thesis|dissertation|scholarship|personal statement|college|discussion post|book report|prompt|syllabus|rubric|ta\\b|due for)\\b",
+ "personal_words": "\\b(?:scholarship|personal statement|college essay|application essay|about (?:myself|yourself)|why i want|supplemental)\\b",
+ "stall_by_demon": {
+  "person": "Write the worst thing they could say, then one calm reply to it. Now it's handled.",
+  "perfectionism": "Lower the bar out loud: \"this version is allowed to be bad.\" Then keep going.",
+  "judgment": "Remember this version is draft zero. Nobody sees it unless you say so.",
+  "overwhelm": "Look only at the current chunk. Hide the rest of the list.",
+  "unclear": "Write the one question you're stuck on, and who could answer it.",
+  "distraction": "Phone in another room, face down. If you reach for it, write the urge on paper and keep going.",
+  "boring": "Put on one song and race it. Stop when the song ends if you want.",
+  "no_time": "Five minutes counts. Do five, then decide."
+ },
+ "stall_general": [
+  "Set a 5-minute timer and do only the next tiny step.",
+  "Move: different room, different chair, or stand up.",
+  "Text a friend: \"Starting ___ now, ask me in 10 minutes if I did.\""
+ ]
+}

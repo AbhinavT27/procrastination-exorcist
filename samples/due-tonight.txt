@@ -1,0 +1,5 @@
+# Made-up sample: the "less than an hour left" case.
+Now: 2027-02-18 23:05
+Task: chem lab report discussion section for Dr. Okafor-Vance's class, haven't started
+Due: tonight 11:59pm
+Why: I don't know what I'm supposed to say in the discussion

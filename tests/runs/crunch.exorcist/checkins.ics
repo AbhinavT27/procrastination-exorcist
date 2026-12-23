@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//procrastination-exorcist//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:exorcist-20261222T201500-1@local
+DTSTAMP:20261222T200500
+DTSTART:20261222T201500
+DTEND:20261222T202000
+SUMMARY:Exorcist check-in 1: lab report discussion section
+DESCRIPTION:Did the first action happen? Is the 10-minute timer done?
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Did the first action happen? Is the 10-minute timer done?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261222T203000-2@local
+DTSTAMP:20261222T200500
+DTSTART:20261222T203000
+DTEND:20261222T203500
+SUMMARY:Exorcist check-in 2: lab report discussion section
+DESCRIPTION:End of the first session. What got done? Write the next tiny step for "Rough draft of the middle + rough draft of the ending".
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:End of the first session. What got done? Write the next tiny step for "Rough draft of the middle + rough draft of the ending".
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261222T211500-3@local
+DTSTAMP:20261222T200500
+DTSTART:20261222T211500
+DTEND:20261222T212000
+SUMMARY:Exorcist check-in 3: lab report discussion section
+DESCRIPTION:Time for chunk 2: Rough draft of the middle + rough draft of the ending. Start a 25-minute timer.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Time for chunk 2: Rough draft of the middle + rough draft of the ending. Start a 25-minute timer.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261222T214500-4@local
+DTSTAMP:20261222T200500
+DTSTART:20261222T214500
+DTEND:20261222T215000
+SUMMARY:Exorcist check-in 4: lab report discussion section
+DESCRIPTION:Time for chunk 3: Read it out loud and fix the worst parts. Start a 25-minute timer.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Time for chunk 3: Read it out loud and fix the worst parts. Start a 25-minute timer.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261222T221500-5@local
+DTSTAMP:20261222T200500
+DTSTART:20261222T221500
+DTEND:20261222T222000
+SUMMARY:Exorcist check-in 5: lab report discussion section
+DESCRIPTION:Time for chunk 4: Final check and submit. Start a 25-minute timer.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Time for chunk 4: Final check and submit. Start a 25-minute timer.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261222T233000-6@local
+DTSTAMP:20261222T200500
+DTSTART:20261222T233000
+DTEND:20261222T233500
+SUMMARY:Exorcist check-in 6: lab report discussion section
+DESCRIPTION:Finish line: is it sent / submitted / done? If not\, what's the one thing left?
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Finish line: is it sent / submitted / done? If not\, what's the one thing left?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,153 @@
+{
+ "crisis": false,
+ "input": {
+  "task": "lab report discussion section",
+  "deadline_text": "tonight 11:59 PM",
+  "why": "i havent even opened the data. i keep scrolling",
+  "minutes": null
+ },
+ "now": "2026-12-22T20:05",
+ "now_display": "Tue Dec 22, 8:05 PM",
+ "task_short": "lab report discussion section",
+ "kind": "writing",
+ "kind_scores": {
+  "writing": {
+   "score": 3,
+   "matched": [
+    "report"
+   ]
+  }
+ },
+ "school_writing": true,
+ "personal_essay": false,
+ "person": null,
+ "topic": null,
+ "demon": {
+  "type": "unclear",
+  "name": "the Fog Wraith",
+  "phrases": [],
+  "inferred": true,
+  "reason": "the next step is foggy, and brains avoid what they can't picture.",
+  "counter": "Make the first step 'find out the next step': one concrete question, written down."
+ },
+ "other_demons": [],
+ "deadline": "2026-12-22T23:59",
+ "deadline_display": "Tue Dec 22, 11:59 PM",
+ "deadline_assumptions": [],
+ "deadline_unparsed": null,
+ "notes": [],
+ "mode": "today",
+ "time_left_minutes": 234,
+ "time_left_display": "3 hours, 54 minutes",
+ "finish_by": "2026-12-22T23:30",
+ "finish_by_display": "Tue Dec 22, 11:30 PM",
+ "session_minutes": 25,
+ "late_night": false,
+ "first_action": "Open a blank doc and title it \"lab report discussion section - ugly draft\".",
+ "first_action_words": 14,
+ "starter": {
+  "minutes": 10,
+  "steps": [
+   "Do the first action (it takes under 2 minutes).",
+   "Set a timer for 10 minutes. Phone face down, out of reach.",
+   "Say it out loud: \"I see you, Fog Wraith. You get ten minutes of being ignored.\"",
+   "Work on only this until the timer rings. Stopping then is allowed. Want more? Keep going for the rest of the 25-minute session."
+  ]
+ },
+ "script": {
+  "label": "First-sentence shape (fill in the blanks; the words are yours)",
+  "lines": [
+   "The question asks ___. My answer: ___, because ___."
+  ],
+  "fill_in_only": true
+ },
+ "passed_note": null,
+ "chunks": [
+  {
+   "n": 1,
+   "title": "Bullet dump: every idea, no sentences + ugly draft of the opening",
+   "minutes": 25,
+   "start": "2026-12-22T20:05",
+   "start_display": "Tue Dec 22, 8:05 PM",
+   "end": "2026-12-22T20:30",
+   "end_display": "Tue Dec 22, 8:30 PM",
+   "night_forced": false
+  },
+  {
+   "n": 2,
+   "title": "Rough draft of the middle + rough draft of the ending",
+   "minutes": 25,
+   "start": "2026-12-22T21:15",
+   "start_display": "Tue Dec 22, 9:15 PM",
+   "end": "2026-12-22T21:40",
+   "end_display": "Tue Dec 22, 9:40 PM",
+   "night_forced": false
+  },
+  {
+   "n": 3,
+   "title": "Read it out loud and fix the worst parts",
+   "minutes": 25,
+   "start": "2026-12-22T21:45",
+   "start_display": "Tue Dec 22, 9:45 PM",
+   "end": "2026-12-22T22:10",
+   "end_display": "Tue Dec 22, 10:10 PM",
+   "night_forced": false
+  },
+  {
+   "n": 4,
+   "title": "Final check and submit",
+   "minutes": 25,
+   "start": "2026-12-22T22:15",
+   "start_display": "Tue Dec 22, 10:15 PM",
+   "end": "2026-12-22T22:40",
+   "end_display": "Tue Dec 22, 10:40 PM",
+   "night_forced": false
+  }
+ ],
+ "checkins": [
+  {
+   "at": "2026-12-22T20:15",
+   "display": "Tue Dec 22, 8:15 PM",
+   "question": "Did the first action happen? Is the 10-minute timer done?",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-22T20:30",
+   "display": "Tue Dec 22, 8:30 PM",
+   "question": "End of the first session. What got done? Write the next tiny step for \"Rough draft of the middle + rough draft of the ending\".",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-22T21:15",
+   "display": "Tue Dec 22, 9:15 PM",
+   "question": "Time for chunk 2: Rough draft of the middle + rough draft of the ending. Start a 25-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-22T21:45",
+   "display": "Tue Dec 22, 9:45 PM",
+   "question": "Time for chunk 3: Read it out loud and fix the worst parts. Start a 25-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-22T22:15",
+   "display": "Tue Dec 22, 10:15 PM",
+   "question": "Time for chunk 4: Final check and submit. Start a 25-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-22T23:30",
+   "display": "Tue Dec 22, 11:30 PM",
+   "question": "Finish line: is it sent / submitted / done? If not, what's the one thing left?",
+   "night_forced": true
+  }
+ ],
+ "stall_moves": [
+  "Write the one question you're stuck on, and who could answer it.",
+  "Switch to bullets. Sentences can come later; ideas can't wait.",
+  "Set a 5-minute timer and do only the next tiny step.",
+  "Move: different room, different chair, or stand up.",
+  "Text a friend: \"Starting ___ now, ask me in 10 minutes if I did.\""
+ ],
+ "health_mention": []
+}

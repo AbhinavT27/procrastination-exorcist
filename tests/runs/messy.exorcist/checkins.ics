@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//procrastination-exorcist//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:exorcist-20261222T081500-1@local
+DTSTAMP:20261222T080500
+DTSTART:20261222T081500
+DTEND:20261222T082000
+SUMMARY:Exorcist check-in 1: call Mr Quillfeather
+DESCRIPTION:Did the first action happen? Is the 10-minute timer done?
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Did the first action happen? Is the 10-minute timer done?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261222T082500-2@local
+DTSTAMP:20261222T080500
+DTSTART:20261222T082500
+DTEND:20261222T083000
+SUMMARY:Exorcist check-in 2: call Mr Quillfeather
+DESCRIPTION:Chunk 2 done? (Make the call (voicemail counts) and note what they said\, with the date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Chunk 2 done? (Make the call (voicemail counts) and note what they said\, with the date)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261222T154500-3@local
+DTSTAMP:20261222T080500
+DTSTART:20261222T154500
+DTEND:20261222T155000
+SUMMARY:Exorcist check-in 3: call Mr Quillfeather
+DESCRIPTION:Time for chunk 3: Send a short follow-up text or email repeating what was agreed. Start a 10-minute timer.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Time for chunk 3: Send a short follow-up text or email repeating what was agreed. Start a 10-minute timer.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exorcist-20261225T084500-4@local
+DTSTAMP:20261222T080500
+DTSTART:20261225T084500
+DTEND:20261225T085000
+SUMMARY:Exorcist check-in 4: call Mr Quillfeather
+DESCRIPTION:Finish line: is it sent / submitted / done? If not\, what's the one thing left?
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Finish line: is it sent / submitted / done? If not\, what's the one thing left?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

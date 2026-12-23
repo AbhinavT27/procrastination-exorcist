@@ -1,0 +1,181 @@
+{
+ "crisis": false,
+ "input": {
+  "task": "write my 650-word essay for the Fernwood Valley Community Scholarship (\"Describe a challenge you turned into a strength\")",
+  "deadline_text": "Friday 5pm",
+  "why": "every time I open the doc I rewrite the first sentence like twenty times. it has to be perfect or it's not worth sending, so I close it",
+  "minutes": 30
+ },
+ "now": "2027-03-10T16:00",
+ "now_display": "Wed Mar 10, 4:00 PM",
+ "task_short": "write your 650-word essay",
+ "kind": "writing",
+ "kind_scores": {
+  "applying": {
+   "score": 1,
+   "matched": [
+    "Scholarship"
+   ]
+  },
+  "writing": {
+   "score": 4,
+   "matched": [
+    "essay",
+    "write"
+   ]
+  }
+ },
+ "school_writing": true,
+ "personal_essay": true,
+ "person": null,
+ "topic": null,
+ "demon": {
+  "type": "perfectionism",
+  "name": "the Perfection Poltergeist",
+  "phrases": [
+   "perfect",
+   "rewrite",
+   "twenty times"
+  ],
+  "inferred": false,
+  "reason": "you're trying to write the final version first, so every start feels like a failure.",
+  "counter": "Make a deliberately bad first version. Ugly drafts are allowed to exist; only finished ones get judged."
+ },
+ "other_demons": [],
+ "deadline": "2027-03-12T17:00",
+ "deadline_display": "Fri Mar 12, 5:00 PM",
+ "deadline_assumptions": [],
+ "deadline_unparsed": null,
+ "notes": [],
+ "mode": "normal",
+ "time_left_minutes": 2940,
+ "time_left_display": "2 days, 1 hour",
+ "finish_by": "2027-03-12T12:00",
+ "finish_by_display": "Fri Mar 12, 12:00 PM",
+ "session_minutes": 30,
+ "late_night": false,
+ "first_action": "Open a blank doc and type the worst possible first sentence, on purpose.",
+ "first_action_words": 13,
+ "starter": {
+  "minutes": 10,
+  "steps": [
+   "Do the first action (it takes under 2 minutes).",
+   "Set a timer for 10 minutes. Phone face down, out of reach.",
+   "Say it out loud: \"I see you, Perfection Poltergeist. You get ten minutes of being ignored.\"",
+   "Work on only this until the timer rings. Stopping then is allowed. Want more? Keep going for the rest of the 30-minute session."
+  ]
+ },
+ "script": {
+  "label": "First-sentence shape (fill in the blanks; the words are yours)",
+  "lines": [
+   "The moment I ___, I realized ___.",
+   "Since then, I ___, which is why ___."
+  ],
+  "fill_in_only": true
+ },
+ "passed_note": null,
+ "chunks": [
+  {
+   "n": 1,
+   "title": "Bullet dump: every idea, no sentences + ugly draft of the opening",
+   "minutes": 30,
+   "start": "2027-03-10T16:00",
+   "start_display": "Wed Mar 10, 4:00 PM",
+   "end": "2027-03-10T16:30",
+   "end_display": "Wed Mar 10, 4:30 PM",
+   "night_forced": false
+  },
+  {
+   "n": 2,
+   "title": "Rough draft of the middle",
+   "minutes": 30,
+   "start": "2027-03-10T22:00",
+   "start_display": "Wed Mar 10, 10:00 PM",
+   "end": "2027-03-10T22:30",
+   "end_display": "Wed Mar 10, 10:30 PM",
+   "night_forced": false
+  },
+  {
+   "n": 3,
+   "title": "Rough draft of the ending",
+   "minutes": 30,
+   "start": "2027-03-11T14:15",
+   "start_display": "Thu Mar 11, 2:15 PM",
+   "end": "2027-03-11T14:45",
+   "end_display": "Thu Mar 11, 2:45 PM",
+   "night_forced": false
+  },
+  {
+   "n": 4,
+   "title": "Read it out loud and fix the worst parts",
+   "minutes": 30,
+   "start": "2027-03-11T19:30",
+   "start_display": "Thu Mar 11, 7:30 PM",
+   "end": "2027-03-11T20:00",
+   "end_display": "Thu Mar 11, 8:00 PM",
+   "night_forced": false
+  },
+  {
+   "n": 5,
+   "title": "Final check and submit",
+   "minutes": 30,
+   "start": "2027-03-12T11:30",
+   "start_display": "Fri Mar 12, 11:30 AM",
+   "end": "2027-03-12T12:00",
+   "end_display": "Fri Mar 12, 12:00 PM",
+   "night_forced": false
+  }
+ ],
+ "checkins": [
+  {
+   "at": "2027-03-10T16:10",
+   "display": "Wed Mar 10, 4:10 PM",
+   "question": "Did the first action happen? Is the 10-minute timer done?",
+   "night_forced": false
+  },
+  {
+   "at": "2027-03-10T16:30",
+   "display": "Wed Mar 10, 4:30 PM",
+   "question": "End of the first session. What got done? Write the next tiny step for \"Rough draft of the middle\".",
+   "night_forced": false
+  },
+  {
+   "at": "2027-03-10T22:00",
+   "display": "Wed Mar 10, 10:00 PM",
+   "question": "Time for chunk 2: Rough draft of the middle. Start a 30-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2027-03-11T14:15",
+   "display": "Thu Mar 11, 2:15 PM",
+   "question": "Time for chunk 3: Rough draft of the ending. Start a 30-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2027-03-11T19:30",
+   "display": "Thu Mar 11, 7:30 PM",
+   "question": "Time for chunk 4: Read it out loud and fix the worst parts. Start a 30-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2027-03-12T11:30",
+   "display": "Fri Mar 12, 11:30 AM",
+   "question": "Time for chunk 5: Final check and submit. Start a 30-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2027-03-12T12:00",
+   "display": "Fri Mar 12, 12:00 PM",
+   "question": "Finish line: is it sent / submitted / done? If not, what's the one thing left?",
+   "night_forced": false
+  }
+ ],
+ "stall_moves": [
+  "Lower the bar out loud: \"this version is allowed to be bad.\" Then keep going.",
+  "Switch to bullets. Sentences can come later; ideas can't wait.",
+  "Set a 5-minute timer and do only the next tiny step.",
+  "Move: different room, different chair, or stand up.",
+  "Text a friend: \"Starting ___ now, ask me in 10 minutes if I did.\""
+ ],
+ "health_mention": []
+}

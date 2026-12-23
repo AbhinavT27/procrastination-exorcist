@@ -1,0 +1,139 @@
+{
+ "crisis": false,
+ "input": {
+  "task": "call Mr. Quillfeather (my landlord) about the leak under the bathroom sink",
+  "deadline_text": "by the weekend",
+  "why": "last time he got annoyed and I hate confrontation",
+  "minutes": 20
+ },
+ "now": "2026-12-22T08:05",
+ "now_display": "Tue Dec 22, 8:05 AM",
+ "task_short": "call Mr Quillfeather",
+ "kind": "phone_call",
+ "kind_scores": {
+  "phone_call": {
+   "score": 3,
+   "matched": [
+    "call"
+   ]
+  }
+ },
+ "school_writing": false,
+ "personal_essay": false,
+ "person": "Mr. Quillfeather",
+ "topic": "the leak under the bathroom sink",
+ "demon": {
+  "type": "person",
+  "name": "the Confrontation Ghoul",
+  "phrases": [
+   "confrontation",
+   "annoyed"
+  ],
+  "inferred": false,
+  "reason": "the task isn't the hard part; the other person's reaction is.",
+  "counter": "Script the first ten seconds so your mouth knows what to do, and pick the exact minute you'll do it."
+ },
+ "other_demons": [],
+ "deadline": "2026-12-25T17:00",
+ "deadline_display": "Fri Dec 25, 5:00 PM",
+ "deadline_assumptions": [
+  "\"by the weekend / end of the week\" read as Friday 5:00 PM"
+ ],
+ "deadline_unparsed": null,
+ "notes": [],
+ "mode": "normal",
+ "time_left_minutes": 4855,
+ "time_left_display": "3 days, 8 hours",
+ "finish_by": "2026-12-25T08:45",
+ "finish_by_display": "Fri Dec 25, 8:45 AM",
+ "session_minutes": 10,
+ "late_night": false,
+ "first_action": "Put Mr. Quillfeather's number on your screen and jot three bullets: who you are, the problem, what you want.",
+ "first_action_words": 19,
+ "starter": {
+  "minutes": 10,
+  "steps": [
+   "Do the first action (it takes under 2 minutes).",
+   "Set a timer for 10 minutes. Phone face down, out of reach.",
+   "Say it out loud: \"I see you, Confrontation Ghoul. You get ten minutes of being ignored.\"",
+   "Work on only this until the timer rings. Stopping then is allowed."
+  ]
+ },
+ "script": {
+  "label": "Call opener (fill in the blanks)",
+  "lines": [
+   "Hi, this is ___ from ___. I'm calling about the leak under the bathroom sink.",
+   "It started ___, and right now ___.",
+   "Could someone ___ by ___?",
+   "If it goes to voicemail: the same three lines, then your number, then \"please call me back by ___.\""
+  ],
+  "fill_in_only": true
+ },
+ "passed_note": null,
+ "chunks": [
+  {
+   "n": 1,
+   "title": "Write your three bullets",
+   "minutes": 10,
+   "start": "2026-12-22T08:05",
+   "start_display": "Tue Dec 22, 8:05 AM",
+   "end": "2026-12-22T08:15",
+   "end_display": "Tue Dec 22, 8:15 AM",
+   "night_forced": false
+  },
+  {
+   "n": 2,
+   "title": "Make the call (voicemail counts) and note what they said, with the date",
+   "minutes": 10,
+   "start": "2026-12-22T08:15",
+   "start_display": "Tue Dec 22, 8:15 AM",
+   "end": "2026-12-22T08:25",
+   "end_display": "Tue Dec 22, 8:25 AM",
+   "night_forced": false
+  },
+  {
+   "n": 3,
+   "title": "Send a short follow-up text or email repeating what was agreed",
+   "minutes": 10,
+   "start": "2026-12-22T15:45",
+   "start_display": "Tue Dec 22, 3:45 PM",
+   "end": "2026-12-22T15:55",
+   "end_display": "Tue Dec 22, 3:55 PM",
+   "night_forced": false
+  }
+ ],
+ "checkins": [
+  {
+   "at": "2026-12-22T08:15",
+   "display": "Tue Dec 22, 8:15 AM",
+   "question": "Did the first action happen? Is the 10-minute timer done?",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-22T08:25",
+   "display": "Tue Dec 22, 8:25 AM",
+   "question": "Chunk 2 done? (Make the call (voicemail counts) and note what they said, with the date)",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-22T15:45",
+   "display": "Tue Dec 22, 3:45 PM",
+   "question": "Time for chunk 3: Send a short follow-up text or email repeating what was agreed. Start a 10-minute timer.",
+   "night_forced": false
+  },
+  {
+   "at": "2026-12-25T08:45",
+   "display": "Fri Dec 25, 8:45 AM",
+   "question": "Finish line: is it sent / submitted / done? If not, what's the one thing left?",
+   "night_forced": false
+  }
+ ],
+ "stall_moves": [
+  "Write the worst thing they could say, then one calm reply to it. Now it's handled.",
+  "Dial before you feel ready; the opener is on the screen, read it.",
+  "Set a 5-minute timer and do only the next tiny step.",
+  "Move: different room, different chair, or stand up.",
+  "Text a friend: \"Starting ___ now, ask me in 10 minutes if I did.\""
+ ],
+ "health_mention": []
+}

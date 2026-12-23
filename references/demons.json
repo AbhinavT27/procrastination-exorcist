@@ -1,0 +1,203 @@
+{
+ "_about": "The eight avoidance 'demons'. Each pattern is a case-insensitive regex matched against the task text and the why-I'm-avoiding text (the why text counts double). The demon with the highest score wins; ties go to the order below. 'reason' is the plain-words version of what's going on; 'counter' is the move the plan is built around. No shame anywhere: the demon is the problem, never the person.",
+ "order": [
+  "person",
+  "perfectionism",
+  "judgment",
+  "overwhelm",
+  "unclear",
+  "distraction",
+  "boring",
+  "no_time"
+ ],
+ "demons": {
+  "person": {
+   "name": "the Confrontation Ghoul",
+   "patterns": [
+    "confront\\w*",
+    "awkward",
+    "annoy\\w*",
+    "angry",
+    "mad at me",
+    "yell\\w*",
+    "argu\\w*",
+    "conflict",
+    "scared to (?:call|ask|tell|talk)",
+    "nervous to (?:call|ask|tell|talk)",
+    "afraid to (?:call|ask|tell|talk)",
+    "hate (?:calling|phone calls|asking|talking to)",
+    "phone anxiety",
+    "bother(?:ing)? (?:him|her|them)",
+    "disappoint\\w*",
+    "gets? (?:mad|upset|weird|annoyed)",
+    "rude",
+    "intimidat\\w*",
+    "what (?:if )?(?:he|she|they)(?:'ll| will)? say"
+   ],
+   "reason": "the task isn't the hard part; the other person's reaction is.",
+   "counter": "Script the first ten seconds so your mouth knows what to do, and pick the exact minute you'll do it."
+  },
+  "perfectionism": {
+   "name": "the Perfection Poltergeist",
+   "patterns": [
+    "perfect\\w*",
+    "has to be (?:good|great|right|amazing|the best)",
+    "needs to be (?:good|great|right|amazing|the best)",
+    "rewrit\\w*",
+    "start(?:ing)? over",
+    "keep (?:editing|changing|redoing|tweaking)",
+    "polish\\w*",
+    "flawless",
+    "(?:\\d+|ten|twenty|fifty|a hundred|a million) times",
+    "first sentence",
+    "not ready",
+    "the best (?:one|essay|version)",
+    "(?:won't|wont|isn't|isnt) good enough to send"
+   ],
+   "reason": "you're trying to write the final version first, so every start feels like a failure.",
+   "counter": "Make a deliberately bad first version. Ugly drafts are allowed to exist; only finished ones get judged."
+  },
+  "judgment": {
+   "name": "the Critic Specter",
+   "patterns": [
+    "judg\\w*",
+    "what (?:will|would) (?:they|people|he|she) think",
+    "embarrass\\w*",
+    "look (?:stupid|dumb|bad)",
+    "sound (?:stupid|dumb)",
+    "not good enough",
+    "reject\\w*",
+    "they'?ll hate",
+    "criticis\\w*",
+    "laugh at",
+    "imp[oa]ster",
+    "compar\\w* (?:myself|to)",
+    "everyone else",
+    "failing",
+    "fail\\b",
+    "(?:will|gonna) be bad"
+   ],
+   "reason": "it feels like the work is a verdict on you, so not starting keeps the verdict away.",
+   "counter": "Do a private 'draft zero' nobody will ever see. Nobody grades the version that stays in your drawer."
+  },
+  "overwhelm": {
+   "name": "the Behemoth of Too Much",
+   "patterns": [
+    "too big",
+    "so much",
+    "overwhelm\\w*",
+    "huge",
+    "massive",
+    "never[- ]ending",
+    "endless",
+    "so many",
+    "too many",
+    "tons of",
+    "a lot of",
+    "mountain",
+    "the whole thing",
+    "\\b\\d{2,}[- ](?:questions?|pages?|problems?|chapters?|items?|slides?)\\b",
+    "pile(?:d)? up",
+    "don'?t even know where"
+   ],
+   "reason": "your brain sees the whole mountain at once, and nobody can start a mountain.",
+   "counter": "Shrink it until the first piece is boring-small, then do only that piece."
+  },
+  "unclear": {
+   "name": "the Fog Wraith",
+   "patterns": [
+    "(?:don'?t|dont|do not) know (?:where|how|what)",
+    "not sure (?:how|what|where)",
+    "no idea",
+    "confus\\w*",
+    "unclear",
+    "(?:don'?t|dont) understand",
+    "what am i supposed",
+    "where to (?:begin|start)",
+    "figure (?:it|out)",
+    "stuck",
+    "lost",
+    "vague",
+    "(?:haven'?t|havent|have not|didn'?t|didnt) (?:even )?(?:opened|started|looked at|touched|begun|read)",
+    "(?:keep|kept) putting (?:it|this|that) off",
+    "(?:keep|kept) (?:avoiding|not (?:starting|doing|calling|opening|looking))",
+    "(?:can'?t|cant|cannot) (?:make|get) myself",
+    "(?:can'?t|cant|cannot) bring myself",
+    "(?:can'?t|cant|cannot) (?:seem to )?(?:get )?start(?:ed)?"
+   ],
+   "reason": "the next step is foggy, and brains avoid what they can't picture.",
+   "counter": "Make the first step 'find out the next step': one concrete question, written down."
+  },
+  "distraction": {
+   "name": "the Scroll Siren",
+   "patterns": [
+    "doom ?scroll\\w*",
+    "(?:keep|kept|been|just|i'?m|im) (?:scrolling|on my phone|watching (?:youtube|tiktok|videos|netflix))",
+    "scroll(?:ing)? (?:on |through )?(?:tiktok|instagram|insta|reddit|twitter|x|my phone|youtube)",
+    "(?:keep|kept) (?:getting |being )?distracted",
+    "distract\\w*",
+    "(?:tiktok|instagram|reels|youtube|netflix) (?:instead|all day|for hours)",
+    "(?:keep|kept) checking my phone",
+    "rabbit hole",
+    "(?:one more|just one more) (?:video|episode)"
+   ],
+   "reason": "the phone gives an instant little reward, and the task gives none until later, so the scroll wins every coin toss.",
+   "counter": "Put distance between you and the reward: phone in another room, one tab open, and a 10-minute start the Siren can't interrupt."
+  },
+  "boring": {
+   "name": "the Tedium Imp",
+   "patterns": [
+    "boring",
+    "bored",
+    "tedious",
+    "mind[- ]numbing",
+    "dull",
+    "pointless",
+    "busywork",
+    "mindless",
+    "repetitive",
+    "snooze",
+    "hate doing",
+    "so dumb",
+    "annoying form",
+    "soul[- ]crushing",
+    "(?:open(?:ing)?|close|closing) the tab"
+   ],
+   "reason": "there's no fear here, just zero reward, and your brain keeps picking something more interesting.",
+   "counter": "Make it short and loud: a timer, a playlist, and a small reward that only happens after."
+  },
+  "no_time": {
+   "name": "the Clock Goblin",
+   "patterns": [
+    "no time",
+    "(?:don'?t|dont) have (?:the )?time",
+    "too busy",
+    "busy",
+    "swamped",
+    "slammed",
+    "never have time",
+    "double shifts?",
+    "between classes",
+    "exhausted",
+    "so tired",
+    "wiped",
+    "no energy"
+   ],
+   "reason": "it feels like it needs a big empty block of time, and those never show up.",
+   "counter": "Stop waiting for the big block. Ten minutes counts, and the plan is built from small slots."
+  }
+ },
+ "inferred_from_kind": {
+  "phone_call": "person",
+  "email": "person",
+  "admin": "boring",
+  "cleaning": "boring",
+  "studying": "overwhelm",
+  "writing": "unclear",
+  "applying": "unclear",
+  "coding": "unclear",
+  "generic": "unclear",
+  "text_message": "person",
+  "homework": "unclear"
+ }
+}
